@@ -1,28 +1,28 @@
 # OpenCue
 
-OpenCue builds open-source tools for AI coding agents and extensions for Medusa commerce. Our agent tools help teams automate browser tasks, run coding agents in parallel without overwriting each other's work, and configure agents consistently across projects.
+OpenCue builds open-source tools for AI coding teams and integrations for Medusa v2. Use our agent tools to automate browser tasks, isolate parallel work, and share project-specific agent configurations.
 
 ## Flagship projects
 
-| Project | What it does |
-| --- | --- |
-| [AgenticBrowser](https://github.com/opencue/agenticbrowser) | Browser automation for AI agents, with support for reusing signed-in browser sessions. OpenCue's fork of Ego Lite adds Linux support. |
-| [GitGuardex](https://github.com/opencue/gitguardex) | Keeps parallel coding agents from overwriting each other's work with isolated Git worktrees, file locks, and pull-request gates. |
-| [Cue](https://github.com/opencue/cuecards) | Loads project-specific skills, MCP servers, and plugins for Claude Code and Codex. |
+| Project | What it does | Start here |
+| --- | --- | --- |
+| [AgenticBrowser](https://github.com/opencue/agenticbrowser) | Automate browser tasks with AI agents using existing signed-in sessions. A Linux-first port of Ego Lite. | [Download](https://github.com/opencue/agenticbrowser/releases/latest) |
+| [GitGuardex](https://github.com/opencue/gitguardex) | Isolate parallel coding agents with Git worktrees, file claims, and pull-request gates. | [Install](https://github.com/opencue/gitguardex#install) |
+| [Cue](https://github.com/opencue/cuecards) | Set which skills, MCP servers, and plugins Claude Code and Codex load for each project. | [Quick start](https://github.com/opencue/cuecards#quick-start) |
 
 ## Medusa extensions
 
-We develop plugins and integrations for Medusa v2, including payment, invoicing, fulfillment, and customer analytics. We also publish storefront components.
+Plugins, integrations, and storefront components for Medusa v2.
 
-| Repository | What it does |
-| --- | --- |
-| [medusa-barion](https://github.com/opencue/medusa-barion) | Payment provider for Barion Smart Gateway. |
-| [medusa-szamlazz.hu](https://github.com/opencue/medusa-szamlazz.hu) | Számlázz.hu invoicing through the Számla Agent XML API. |
-| [medusa-mygls](https://github.com/opencue/medusa-mygls) | Fulfillment provider for GLS Hungary through MyGLS. |
-| [medusa-foxpost](https://github.com/opencue/medusa-foxpost) | Fulfillment provider for Foxpost parcel lockers and home delivery. |
-| [medusa-mpl](https://github.com/opencue/medusa-mpl) | Fulfillment provider for MPL / Magyar Posta. |
-| [medusa-customer-analytics](https://github.com/opencue/medusa-customer-analytics) | Medusa Admin dashboard for checkout funnel analytics and customer win-back opportunities. |
-| [medusa-mobile-tabbar](https://github.com/opencue/medusa-mobile-tabbar) | React component for mobile storefront navigation. |
+| Repository | Area | What it does | Stars |
+| --- | --- | --- | --- |
+| [medusa-barion](https://github.com/opencue/medusa-barion) | Payments | Barion Smart Gateway payment provider. | ![GitHub stars for medusa-barion](https://img.shields.io/github/stars/opencue/medusa-barion?label=%E2%98%85) |
+| [medusa-szamlazz.hu](https://github.com/opencue/medusa-szamlazz.hu) | Invoicing | Számlázz.hu invoicing through the Számla Agent API. | ![GitHub stars for medusa-szamlazz.hu](https://img.shields.io/github/stars/opencue/medusa-szamlazz.hu?label=%E2%98%85) |
+| [medusa-mygls](https://github.com/opencue/medusa-mygls) | Fulfillment | GLS Hungary shipping through MyGLS. | ![GitHub stars for medusa-mygls](https://img.shields.io/github/stars/opencue/medusa-mygls?label=%E2%98%85) |
+| [medusa-foxpost](https://github.com/opencue/medusa-foxpost) | Fulfillment | Foxpost parcel lockers and home delivery. | ![GitHub stars for medusa-foxpost](https://img.shields.io/github/stars/opencue/medusa-foxpost?label=%E2%98%85) |
+| [medusa-mpl](https://github.com/opencue/medusa-mpl) | Fulfillment | MPL / Magyar Posta shipping provider. | ![GitHub stars for medusa-mpl](https://img.shields.io/github/stars/opencue/medusa-mpl?label=%E2%98%85) |
+| [medusa-customer-analytics](https://github.com/opencue/medusa-customer-analytics) | Analytics | Checkout funnel and customer win-back dashboard in Medusa Admin. | ![GitHub stars for medusa-customer-analytics](https://img.shields.io/github/stars/opencue/medusa-customer-analytics?label=%E2%98%85) |
+| [medusa-mobile-tabbar](https://github.com/opencue/medusa-mobile-tabbar) | Storefront | React navigation bar for mobile storefronts. | ![GitHub stars for medusa-mobile-tabbar](https://img.shields.io/github/stars/opencue/medusa-mobile-tabbar?label=%E2%98%85) |
 
 ## More developer tools
 
