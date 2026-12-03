@@ -1,0 +1,52 @@
+name: Profile README
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  profile-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Render Markdown and check public OpenCue repository links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import re
+          from html.parser import HTMLParser
+          from subprocess import check_output
+
+          class RepositoryLinks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.names = set()
+
+              def handle_starttag(self, tag, attrs):
+                  href = dict(attrs).get("href") or ""
+                  if tag == "a" and (match := re.match(r"https://github\.com/opencue/([^/?#]+)", href, re.I)):
+                      self.names.add(match[1].lower())
+
+          html = check_output(["gh", "api", "markdown", "-f", "mode=gfm",
+                               "-f", "context=opencue/.github", "-F", "text=@profile/README.md"], text=True)
+          links = RepositoryLinks()
+          links.feed(html)
+          if not links.names:
+              raise SystemExit("The rendered profile has no OpenCue repository links.")
+
+          pages = json.loads(check_output(["gh", "api", "--paginate", "--slurp",
+                                          "orgs/opencue/repos?type=public&per_page=100"], text=True))
+          public = {repo["name"].lower() for page in pages for repo in page if repo["visibility"] == "public"}
+          if missing := sorted(links.names - public):
+              raise SystemExit("Missing or non-public OpenCue repositories: " + ", ".join(missing))
+          print(f"Rendered the profile and checked {len(links.names)} public OpenCue repositories.")
+          PY
