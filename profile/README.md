@@ -1,12 +1,12 @@
 # OpenCue
 
-OpenCue builds open-source tools for AI coding teams and integrations for Medusa v2. Use our agent tools to automate browser tasks, isolate parallel work, and share project-specific agent configurations.
+OpenCue builds open-source tools for AI coding agents and extensions for Medusa v2. Find browser automation for Claude Code and Codex, isolated Git worktrees for parallel agents, and per-project profiles for skills, plugins, and Model Context Protocol (MCP) servers.
 
 ## Flagship projects
 
 | Project | What it does | Start here |
 | --- | --- | --- |
-| [AgenticBrowser](https://github.com/opencue/agenticbrowser) | Automate browser tasks with AI agents using existing signed-in sessions. A Linux-first port of Ego Lite. | [Download](https://github.com/opencue/agenticbrowser/releases/latest) |
+| [AgenticBrowser](https://github.com/opencue/agenticbrowser) | Automate browser tasks with AI agents using existing signed-in Chromium sessions. Available on Linux and Windows (beta). | [Download](https://github.com/opencue/agenticbrowser/releases/latest) |
 | [GitGuardex](https://github.com/opencue/gitguardex) | Isolate parallel coding agents with Git worktrees, file claims, and pull-request gates. | [Install](https://github.com/opencue/gitguardex#install) |
 | [Cue](https://github.com/opencue/cuecards) | Set which skills, MCP servers, and plugins Claude Code and Codex load for each project. | [Quick start](https://github.com/opencue/cuecards#quick-start) |
 
@@ -28,6 +28,13 @@ Plugins, integrations, and storefront components for Medusa v2.
 
 - [Colony](https://github.com/opencue/colony) — local-first coordination for coding agents, including task claims and handoffs.
 - [Codex FleetUI](https://github.com/opencue/codex-fleetui) — a tmux dashboard and worker pool for operating multiple Codex accounts.
-- [Skills](https://github.com/opencue/skills) and [MCPs](https://github.com/opencue/mcps) — companion repositories for agent tooling.
+- [AuthMux](https://github.com/opencue/authmux) — switch Codex CLI accounts using named local login snapshots.
+- [Claude Memory Manager Daemon](https://github.com/opencue/claude-memory-manager-daemon) — audit and organize Claude Code’s file-based memory.
+- [Cue Skills](https://github.com/opencue/skills) — reusable agent skills organized by task and technology.
+- [Cue MCP Registry](https://github.com/opencue/mcps) — MCP server configurations that Cue profiles reference by ID.
+- [Awesome CLIs](https://github.com/opencue/awesome-clis) — find the command-line tools each Cue profile uses.
+- [FlashPaste](https://github.com/opencue/flashpaste) — paste GNOME Wayland screenshots into terminal coding agents.
+- [Google Ads CLI](https://github.com/opencue/google-ads-cli) — inspect accounts and manage campaigns from the terminal, with dry-run enabled by default.
+- [Run Analytics](https://github.com/opencue/run-analytics) — opt-in, PostHog-based run statistics for GitGuardex and Cue.
 
 [Browse all public repositories](https://github.com/orgs/opencue/repositories?type=public). For bug reports, feature requests, or contributions, open an issue or pull request in the relevant repository.
