@@ -16,6 +16,8 @@ Run Claude Code and Codex in parallel without overwriting each other's work. Eac
 
 Choose which skills, MCP servers, and plugins Claude Code and Codex load before they start. Profiles are set per project directory, so each codebase can have its own tools. [Quick start](https://github.com/opencue/cuecards#quick-start)
 
+<a name="more-developer-tools"></a>
+
 ## Agent coordination and configuration
 
 ### [Colony](https://github.com/opencue/colony)
@@ -59,6 +61,8 @@ Paste screenshots from GNOME Wayland into terminal coding agents, including Clau
 ### [Google Ads CLI](https://github.com/opencue/google-ads-cli)
 
 Inspect Google Ads accounts and manage campaigns with a single-file Python CLI. Dry-run is on by default so you can preview campaign changes.
+
+<a name="medusa-extensions"></a>
 
 ## Medusa v2 integrations
 
